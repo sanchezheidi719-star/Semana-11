@@ -1,0 +1,8 @@
+Una plataforma tecnológica que promueve participación ciudadana necesita una base de datos para guardar la información de manera ordenada.
+La base de datos permite consultar, actualizar y mantener registros de causas, apoyos y usuarios.
+La autenticación de usuarios es importante porque protege el acceso a funciones sensibles y evita usos indebidos.
+También ayuda a distinguir quién puede crear, modificar o visualizar cierta información.
+La protección de la información es esencial para cuidar la privacidad de la comunidad y evitar filtraciones.
+Cuando los datos están bien protegidos, la plataforma genera más confianza entre los usuarios.
+Esto mejora la participación y garantiza que las acciones sean transparentes y seguras.
+Una buena arquitectura tecnológica fortalece la confianza, la responsabilidad y la sostenibilidad del proyecto.

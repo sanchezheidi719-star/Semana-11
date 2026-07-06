@@ -1,0 +1,5 @@
+El login permite identificar a un usuario antes de darle acceso a ciertas funciones.
+Algunas rutas deben estar protegidas porque pueden contener información privada o acciones sensibles.
+La autenticación ayuda a evitar que personas no autorizadas manipulen datos o registros.
+También permite diferenciar entre administradores, voluntarios y visitantes.
+No se deben exponer públicamente contraseñas, documentos de identidad, teléfonos, direcciones, tokens ni claves de API.
